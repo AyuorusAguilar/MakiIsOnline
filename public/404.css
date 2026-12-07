@@ -1,0 +1,50 @@
+/* Color Palette! */
+:root{
+    --background-color: #290044; 
+    --border-color: #38005d8f; 
+    --text-color : #EEE3B0;
+    --text-color-softer : #827e68;
+    --banner-color : white;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    padding: 0px;
+    margin: 0px;
+
+    background-image: url("/img/rainbowstr.gif");
+    color: var(--text-color);
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+.tag{
+    text-align: center;
+    max-width: 300px;
+    background-color: var(--background-color);
+    padding: 20px 16px;
+    box-shadow: 8px 8px 2px 1px #1300206d;
+}
+
+h1{
+    padding: 0;
+    margin: 0;
+    font-size: 48px;
+}
+
+button{
+    background-color: #D552A3;
+    border: none;
+    border-radius: 1px;
+    box-shadow: 8px 8px 2px 1px #130020e9;
+    transform: translate(0px, 0px);
+    transition: transform 0.1s;
+}
+button:active {
+    transform: translate(2px, 2px);
+}

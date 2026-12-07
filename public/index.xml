@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Holaaa, gracias por visitar mi blog! on My New Hugo Project</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content in Holaaa, gracias por visitar mi blog! on My New Hugo Project</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 06 Dec 2026 20:08:48 -0600</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Botón</title>
+				<link>http://localhost:1313/artwork/boton/</link>
+				<pubDate>Sun, 06 Dec 2026 20:08:48 -0600</pubDate>
+				<guid>http://localhost:1313/artwork/boton/</guid>
+				<description>&lt;p&gt;Mira este botón, me gusta mucho!&lt;/p&gt;&#xA;&lt;style&gt;&#xA;.shadow{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 0;&#xA;&#x9;display: inline-block;&#xA;&#x9;box-shadow: 2px 2px 2px 0px #EEE3B0;&#xA;}&#xA;.boton_masoquista{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 5px;&#xA;&#x9;background-color: #d552a3;&#xA;&#x9;border: none;&#xA;&#x9;border-radius: 1px;&#xA;&#x9;transform: translate(0px, 0px);&#xA;&#x9;transition: all 0.1s;&#xA;}&#xA;&#xA;.boton_masoquista:active {&#xA;&#x9;transform: translate(2px, 2px);&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div style=&#34;text-align:center;&#34;&gt;&#xA;&lt;div class=&#34;shadow&#34;&gt;&#xA;&lt;button class=&#34;boton_masoquista&#34;&gt;Presioname &gt;_&lt; !!!&lt;/button&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>GUIs en terminales!</title>
+				<link>http://localhost:1313/artwork/terminal/</link>
+				<pubDate>Sat, 05 Dec 2026 11:41:42 -0600</pubDate>
+				<guid>http://localhost:1313/artwork/terminal/</guid>
+				<description>&lt;p&gt;Hace un par de días, para un proyecto en el que estoy trabajando, me dio por buscar si era posible usar el mouse en la terminal. Resulta que no solo es posible, sino que hacer interfaces gráficas (GUIs) para terminales es bastante fácil y hasta divertido!&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/img/terminal.gif&#34; alt=&#34;Temas de colores!&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Me divertí tanto que hice varios temas que puedes cambiar presionando un botón. Me puso a pensar cómo siempre digo que no soy un artista visual, pero me gusta mucho jugar con paletas de colores.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

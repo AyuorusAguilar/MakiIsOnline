@@ -1,0 +1,5 @@
+{{ define "blogfeed" }}
+    {{ range .Pages }}
+        {{ partial "entry.html" .}}
+    {{ end }}
+{{ end }}

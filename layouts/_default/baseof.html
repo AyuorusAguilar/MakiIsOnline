@@ -1,0 +1,33 @@
+<!-- Hey there handsome creature! I'm glad you thought my blog
+ was interesting enough to check the source code (or maybe you
+ just wanted to see how that silly button worked)! Anyhow, feel
+ free to take everything you want unless you're a nasty data
+ center feeding your nasty LLMs honest people's un-nasty code,
+ in that case, you're such a poopy head! I just realized now
+ I am writting this in English instead of Spanish. There's
+ something about using vsc that makes me go all english mode.
+ It's pretty late too, so that might have something to do with
+ it. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        {{ partial "header.html" . }}
+    <div class="anotherBody">
+            <div class="leftBar">
+                {{ partial "categories.html" . }}
+                {{ partial "aboutMe.html" . }}
+            </div>
+            <div class="blogfeed">
+                {{ block "blogfeed" . }}Oops{{ end }}
+            </div>
+        </div>
+    </div>
+</body>
+</html> 

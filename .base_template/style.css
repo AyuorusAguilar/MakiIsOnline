@@ -1,0 +1,100 @@
+/* Color Palette! */
+:root{
+    --background-color: #290044; 
+    --border-color: #38005d8f; 
+    --text-color : #EEE3B0;
+    --text-color-softer : #827e68;
+    --banner-color : white;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+body{
+    background-image: url("img/rainbowstr.gif");
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.wrapper{
+    margin: auto;
+    max-width: 800px;
+}
+header{
+    background-image: url("img/banner.jpeg");
+    background-position: center;
+    background-size: cover;
+    height: 200px;
+    margin-bottom: 12px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.bannerTitle{
+    color: var(--banner-color);
+    padding-left: 10px;
+    font-size: 100px;
+}
+.anotherBody {
+    display: flex;
+}
+/* LeftBar */
+.leftBar{
+    width: 200px;
+    margin-right: 12px;
+}
+.leftItem {
+    background-color: var(--background-color);
+    border-color: var(--border-color);
+    border-style: solid;
+    color: var(--text-color);
+    padding: 8px 12px;
+    margin-bottom: 12px;
+}
+.leftItemTittle {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Navi */
+.contentList{
+    padding-left: 4px;
+    padding-bottom: 8px;
+}
+.contentUnorderedList{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+/* AboutMe */
+.aboutMeText{
+    font-size: small;
+    text-align: justify;
+}
+/* Blog */
+.blogfeed {
+    flex: 1;
+}
+
+.entry{
+    background-color: var(--background-color);
+    border-color: var(--border-color);
+    border-style: solid;
+    padding: 12px 24px;
+}
+.entryTitle{
+    text-align: center;
+}
+.entryImg{
+    display: block;
+    margin: auto;
+    max-width: 400px;
+}
+.entryFooter{
+    font-size: small;
+    color: var(--text-color-softer);
+}
+

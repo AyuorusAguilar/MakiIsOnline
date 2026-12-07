@@ -1,6 +1,8 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'My New Hugo Project'
+defaultContentLanguage = "es"
+
 [markup]
 [markup.goldmark]
 [markup.goldmark.renderer]
@@ -9,3 +11,9 @@ title = 'My New Hugo Project'
 [privacy.youTube]
   disable = false
   privacyEnhanced = false
+
+[languages]
+  [languages.es]
+    locale = "es-MX"
+    direction = 'ltr'
+    label = 'Spanish'

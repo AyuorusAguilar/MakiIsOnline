@@ -5,20 +5,27 @@
 		<link>https://example.org/</link>
 		<description>Recent content in Holaaa, gracias por visitar mi blog! on My New Hugo Project</description>
 		<generator>Hugo</generator>
-		<language>en-us</language>
+		<language>es-MX</language>
 		
 		
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 20:08:48 -0600</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 00:15:12 -0600</lastBuildDate>
 		
 			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tengo una canción favorita</title>
+				<link>https://example.org/media/bless/</link>
+				<pubDate>Mon, 07 Dec 2026 00:15:12 -0600</pubDate>
+				<guid>https://example.org/media/bless/</guid>
+				<description>&lt;p&gt;Ustedes tienen una? No tengo un punto de referencia muy grande, pero creo que escucho mucha más música que la mayoría de gente, al igual que juego muchísimos más videojuegos que el jugador promedio. Hace varios años me habría resultado totalmente imposible elegir una canción favorita o un videojuego favorito. Habría dicho &amp;ldquo;Hay tantos juegos/canciones que me gustan, y  me gustan por razones tan distintas que sería injusto compararlos&amp;rdquo;, y bueno, en general sigue siendo cierto. Me sería imposible, por ejemplo, elegir una &amp;ldquo;Segunda canción favorita&amp;rdquo; o un &amp;ldquo;Segundo videojuego favorito&amp;rdquo;. Pero el primer lugar lo tengo muy claro. Mi videojuego favorito es &lt;strong&gt;Outer Wilds&lt;/strong&gt;, pero todo el mundo ya sabe eso. Lo que casi nadie sabe es cuál es mi canción favorita.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Botón</title>
 				<link>https://example.org/artwork/boton/</link>
 				<pubDate>Sun, 06 Dec 2026 20:08:48 -0600</pubDate>
 				<guid>https://example.org/artwork/boton/</guid>
-				<description>&lt;p&gt;Mira este botón, me gusta mucho!&lt;/p&gt;&#xA;&lt;style&gt;&#xA;.shadow{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 0;&#xA;&#x9;display: inline-block;&#xA;&#x9;box-shadow: 2px 2px 2px 0px #EEE3B0;&#xA;}&#xA;.boton_masoquista{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 5px;&#xA;&#x9;background-color: #d552a3;&#xA;&#x9;border: none;&#xA;&#x9;border-radius: 1px;&#xA;&#x9;transform: translate(0px, 0px);&#xA;&#x9;transition: all 0.1s;&#xA;}&#xA;&#xA;.boton_masoquista:active {&#xA;&#x9;transform: translate(2px, 2px);&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div style=&#34;text-align:center;&#34;&gt;&#xA;&lt;div class=&#34;shadow&#34;&gt;&#xA;&lt;button class=&#34;boton_masoquista&#34;&gt;Presioname &gt;_&lt; !!!&lt;/button&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
+				<description>&lt;p&gt;Mira este botón, me gusta mucho!&lt;/p&gt;&#xA;&lt;style&gt;&#xA;.shadow{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 0;&#xA;&#x9;display: inline-block;&#xA;&#x9;box-shadow: 2px 2px 2px 0px #10001b;&#xA;}&#xA;.boton_masoquista{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 5px;&#xA;&#x9;background-color: #d552a3;&#xA;&#x9;border: none;&#xA;&#x9;border-radius: 1px;&#xA;&#x9;transform: translate(0px, 0px);&#xA;&#x9;transition: all 0.1s;&#xA;}&#xA;&#xA;.boton_masoquista:active {&#xA;&#x9;transform: translate(2px, 2px);&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div style=&#34;text-align:center;&#34;&gt;&#xA;&lt;div class=&#34;shadow&#34;&gt;&#xA;&lt;button class=&#34;boton_masoquista&#34;&gt;Presioname &gt;_&lt; !!!&lt;/button&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
 			</item>
 			<item>
 				<title>GUIs en terminales!</title>

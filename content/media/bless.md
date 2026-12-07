@@ -1,10 +1,8 @@
 ---
 date: 2026-12-07T00:15:12-06:00
-draft: true
-title: Empty
+draft: false
+title: "Tengo una canción favorita"
 ---
-# Tengo una canción favorita!
-
 Ustedes tienen una? No tengo un punto de referencia muy grande, pero creo que escucho mucha más música que la mayoría de gente, al igual que juego muchísimos más videojuegos que el jugador promedio. Hace varios años me habría resultado totalmente imposible elegir una canción favorita o un videojuego favorito. Habría dicho "Hay tantos juegos/canciones que me gustan, y  me gustan por razones tan distintas que sería injusto compararlos", y bueno, en general sigue siendo cierto. Me sería imposible, por ejemplo, elegir una "Segunda canción favorita" o un "Segundo videojuego favorito". Pero el primer lugar lo tengo muy claro. Mi videojuego favorito es **Outer Wilds**, pero todo el mundo ya sabe eso. Lo que casi nadie sabe es cuál es mi canción favorita.
 
 {{< youtube 9vP2mcXzRZ8 >}}
@@ -14,3 +12,5 @@ Me gustaría poder poner en palabras _todo_ lo que me hace sentir esta canción,
 Además, creo que algo que me gusta mucho de esta canción es que me hace ver la belleza en aspectos de la vida que generalmente evito, en la mundanidad, en el sacrificio, en el dolor, en la falta de sentido. Esta canción se siente como levantarte a las 5 de la mañana y ver salir el sol desde el transporte público, cuando puedes sentir el aire frio helando tus pulmones a cada inhalación y apenas puedes mantener los parpados abiertos. O como estar en una estación de autobuses, recargado de manera muy incómoda contra una maleta, a punto de subir al autobus. O como el mismo viaje en el autobus, cuando por varias horas la vida autenticamente no trata de nada y toda mi experiencia se resume en el paisaje que puedo ver por la ventana. Mi momento favorito del día es el pequeño intervalo entre la oscuridad total y el amanecer, cuando comienza a haber luz pero no calidez y el cielo se ilumina de gris. Quizá es algo biológico, siempre he pensado que ese es el mejor momento para acostarse a dormir, así que no suelo experimentarlo mucho, pero esta canción, me hace sentir lo mismo.
 
 Me estoy forzando mucho a decir cosas sobre la canción, ya no se me ocurre nada más. La verdad es que no quería decir nada con esta entrada, sólo quería compartir la canción. A pesar de que es mi canción favorita la escucho como dos veces al año, porque no quiero nunca pierda su magia. Mientras construía este sitio, Spotify me la coló en la reproducción aleatoria, y mientras la escuchaba sentí que estaba aprovechando bien mi tiempo. Por una vez me hizo sentir que estaba desperdiciando mi vida, así que supuse que sería buena idea escribir aquí sobre eso.
+
+Por si el enlace a youtube deja de cargar algún día, la canción era _Bless this mornign year_ de _Helios_.

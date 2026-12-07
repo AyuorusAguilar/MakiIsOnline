@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://example.org/media/</loc>
+    <lastmod>2026-12-07T00:15:12-06:00</lastmod>
+  </url><url>
+    <loc>https://example.org/media/bless/</loc>
+    <lastmod>2026-12-07T00:15:12-06:00</lastmod>
+  </url><url>
     <loc>https://example.org/artwork/</loc>
     <lastmod>2026-12-06T20:08:48-06:00</lastmod>
   </url><url>
@@ -15,8 +21,6 @@
     <lastmod>2026-12-05T11:41:42-06:00</lastmod>
   </url><url>
     <loc>https://example.org/categories/</loc>
-  </url><url>
-    <loc>https://example.org/media/</loc>
   </url><url>
     <loc>https://example.org/tags/</loc>
   </url>

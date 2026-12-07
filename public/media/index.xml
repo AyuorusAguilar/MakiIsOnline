@@ -5,11 +5,20 @@
 		<link>https://example.org/media/</link>
 		<description>Recent content in Media on My New Hugo Project</description>
 		<generator>Hugo</generator>
-		<language>en-us</language>
+		<language>es-MX</language>
 		
 		
 		
+		
+			<lastBuildDate>Mon, 07 Dec 2026 00:15:12 -0600</lastBuildDate>
 		
 			<atom:link href="https://example.org/media/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tengo una canción favorita</title>
+				<link>https://example.org/media/bless/</link>
+				<pubDate>Mon, 07 Dec 2026 00:15:12 -0600</pubDate>
+				<guid>https://example.org/media/bless/</guid>
+				<description>&lt;p&gt;Ustedes tienen una? No tengo un punto de referencia muy grande, pero creo que escucho mucha más música que la mayoría de gente, al igual que juego muchísimos más videojuegos que el jugador promedio. Hace varios años me habría resultado totalmente imposible elegir una canción favorita o un videojuego favorito. Habría dicho &amp;ldquo;Hay tantos juegos/canciones que me gustan, y  me gustan por razones tan distintas que sería injusto compararlos&amp;rdquo;, y bueno, en general sigue siendo cierto. Me sería imposible, por ejemplo, elegir una &amp;ldquo;Segunda canción favorita&amp;rdquo; o un &amp;ldquo;Segundo videojuego favorito&amp;rdquo;. Pero el primer lugar lo tengo muy claro. Mi videojuego favorito es &lt;strong&gt;Outer Wilds&lt;/strong&gt;, pero todo el mundo ya sabe eso. Lo que casi nadie sabe es cuál es mi canción favorita.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>

@@ -5,3 +5,7 @@ title = 'My New Hugo Project'
 [markup.goldmark]
 [markup.goldmark.renderer]
   unsafe = true
+[privacy]
+[privacy.youTube]
+  disable = false
+  privacyEnhanced = false

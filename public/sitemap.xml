@@ -2,20 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/artwork/</loc>
+    <loc>https://example.org/artwork/</loc>
     <lastmod>2026-12-06T20:08:48-06:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/artwork/boton/</loc>
+    <loc>https://example.org/artwork/boton/</loc>
     <lastmod>2026-12-06T20:08:48-06:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://example.org/</loc>
     <lastmod>2026-12-05T11:41:44-06:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/artwork/terminal/</loc>
+    <loc>https://example.org/artwork/terminal/</loc>
     <lastmod>2026-12-05T11:41:42-06:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://example.org/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://example.org/media/</loc>
+  </url><url>
+    <loc>https://example.org/tags/</loc>
   </url>
 </urlset>

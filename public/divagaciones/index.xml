@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Divagaciones on My New Hugo Project</title>
+		<link>https://example.org/divagaciones/</link>
+		<description>Recent content in Divagaciones on My New Hugo Project</description>
+		<generator>Hugo</generator>
+		<language>es-MX</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Dec 2026 22:42:23 -0600</lastBuildDate>
+		
+			<atom:link href="https://example.org/divagaciones/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://example.org/divagaciones/mente/</link>
+				<pubDate>Thu, 10 Dec 2026 22:42:23 -0600</pubDate>
+				<guid>https://example.org/divagaciones/mente/</guid>
+				<description>&lt;p&gt;Hoy tuve un día insoportable debido únicamente a los contenidos de mi propio mundo interior. La mente realmente es el único enemigo. Cuánto daría por poder controlar la mía. Nadie me ha hecho sufrir más que mi propia mente.&lt;/p&gt;&#xA;&lt;p&gt;El determinista en mi cree que realmente debería ir al psiquiatra a que me den de esas pastillas que hacen que tu mente se calle por un rato, porque si mis acciones son sólo el resultado de mi química cerebral, y tengo realmente un desbalance en las partes que importan, entonces tal vez nunca seré capaz de funcionar correctamente porque mi cerebro simplemente no es capaz por sí mismo de hacerlo (Aunque el pensamiento en sí, no es muy determinista, porque asume que yo tengo el poder de decidir recibir tratamiento o no). Otra parte de mi que no sabría cómo llamar cree que eso sería muy cobarde, que yo ya poseo el potencial de controlar mi mente y realmente todo lo que tengo que hacer es practicar, que es lo mismo que con cualquier otra disciplina que haya intentado antes, que si dejase de desistir tras cada fracaso y dejase de poner tantas excusas, habría logrado ya tantas cosas&amp;hellip;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -10,11 +10,39 @@
 		
 		
 		
-			<lastBuildDate>Mon, 07 Dec 2026 00:15:12 -0600</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 23:25:10 -0600</lastBuildDate>
 		
 			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Tengo una canción favorita</title>
+				<title></title>
+				<link>https://example.org/notas/third/</link>
+				<pubDate>Thu, 10 Dec 2026 23:25:10 -0600</pubDate>
+				<guid>https://example.org/notas/third/</guid>
+				<description>&lt;p&gt;Debería dejar los videojuegos para siempre. Lo que tengo &lt;em&gt;definitivamente&lt;/em&gt; es una adicción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/notas/second/</link>
+				<pubDate>Thu, 10 Dec 2026 23:23:13 -0600</pubDate>
+				<guid>https://example.org/notas/second/</guid>
+				<description>&lt;p&gt;Nunca olvidar:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://example.org/img/carb.png&#34; alt=&#34;I am, am I not? qwq&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/divagaciones/mente/</link>
+				<pubDate>Thu, 10 Dec 2026 22:42:23 -0600</pubDate>
+				<guid>https://example.org/divagaciones/mente/</guid>
+				<description>&lt;p&gt;Hoy tuve un día insoportable debido únicamente a los contenidos de mi propio mundo interior. La mente realmente es el único enemigo. Cuánto daría por poder controlar la mía. Nadie me ha hecho sufrir más que mi propia mente.&lt;/p&gt;&#xA;&lt;p&gt;El determinista en mi cree que realmente debería ir al psiquiatra a que me den de esas pastillas que hacen que tu mente se calle por un rato, porque si mis acciones son sólo el resultado de mi química cerebral, y tengo realmente un desbalance en las partes que importan, entonces tal vez nunca seré capaz de funcionar correctamente porque mi cerebro simplemente no es capaz por sí mismo de hacerlo (Aunque el pensamiento en sí, no es muy determinista, porque asume que yo tengo el poder de decidir recibir tratamiento o no). Otra parte de mi que no sabría cómo llamar cree que eso sería muy cobarde, que yo ya poseo el potencial de controlar mi mente y realmente todo lo que tengo que hacer es practicar, que es lo mismo que con cualquier otra disciplina que haya intentado antes, que si dejase de desistir tras cada fracaso y dejase de poner tantas excusas, habría logrado ya tantas cosas&amp;hellip;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/notas/first/</link>
+				<pubDate>Tue, 08 Dec 2026 00:01:25 -0600</pubDate>
+				<guid>https://example.org/notas/first/</guid>
+				<description>&lt;p&gt;I am, am I not? qwq&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://example.org/img/amI.png&#34; alt=&#34;I am, am I not? qwq&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Tengo una canción favorita!</title>
 				<link>https://example.org/media/bless/</link>
 				<pubDate>Mon, 07 Dec 2026 00:15:12 -0600</pubDate>
 				<guid>https://example.org/media/bless/</guid>
@@ -25,7 +53,7 @@
 				<link>https://example.org/artwork/boton/</link>
 				<pubDate>Sun, 06 Dec 2026 20:08:48 -0600</pubDate>
 				<guid>https://example.org/artwork/boton/</guid>
-				<description>&lt;p&gt;Mira este botón, me gusta mucho!&lt;/p&gt;&#xA;&lt;style&gt;&#xA;.shadow{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 0;&#xA;&#x9;display: inline-block;&#xA;&#x9;box-shadow: 2px 2px 2px 0px #10001b;&#xA;}&#xA;.boton_masoquista{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 5px;&#xA;&#x9;background-color: #d552a3;&#xA;&#x9;border: none;&#xA;&#x9;border-radius: 1px;&#xA;&#x9;transform: translate(0px, 0px);&#xA;&#x9;transition: all 0.1s;&#xA;}&#xA;&#xA;.boton_masoquista:active {&#xA;&#x9;transform: translate(2px, 2px);&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div style=&#34;text-align:center;&#34;&gt;&#xA;&lt;div class=&#34;shadow&#34;&gt;&#xA;&lt;button class=&#34;boton_masoquista&#34;&gt;Presioname &gt;_&lt; !!!&lt;/button&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
+				<description>&lt;p&gt;Mira este botón, me gusta mucho!&lt;/p&gt;&#xA;&lt;style&gt;&#xA;.shadow{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 0;&#xA;&#x9;display: inline-block;&#xA;&#x9;box-shadow: 3px 3px 3px 0px #801a58;&#xA;}&#xA;.boton_masoquista{&#xA;&#x9;margin: 0;&#xA;&#x9;padding: 5px;&#xA;&#x9;background-color: #d552a3;&#xA;&#x9;border: none;&#xA;&#x9;border-radius: 1px;&#xA;&#x9;transform: translate(0px, 0px);&#xA;&#x9;transition: all 0.1s;&#xA;}&#xA;&#xA;.boton_masoquista:active {&#xA;&#x9;transform: translate(2px, 2px);&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div style=&#34;text-align:center;&#34;&gt;&#xA;&lt;div class=&#34;shadow&#34;&gt;&#xA;&lt;button class=&#34;boton_masoquista&#34;&gt;Presioname &gt;_&lt; !!!&lt;/button&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
 			</item>
 			<item>
 				<title>GUIs en terminales!</title>

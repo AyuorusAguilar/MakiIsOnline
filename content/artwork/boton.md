@@ -11,7 +11,7 @@ Mira este botón, me gusta mucho!
 	margin: 0;
 	padding: 0;
 	display: inline-block;
-	box-shadow: 2px 2px 2px 0px #10001b;
+	box-shadow: 3px 3px 3px 0px #801a58;
 }
 .boton_masoquista{
 	margin: 0;

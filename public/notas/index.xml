@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Notas on My New Hugo Project</title>
+		<link>https://example.org/notas/</link>
+		<description>Recent content in Notas on My New Hugo Project</description>
+		<generator>Hugo</generator>
+		<language>es-MX</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Dec 2026 23:25:10 -0600</lastBuildDate>
+		
+			<atom:link href="https://example.org/notas/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://example.org/notas/third/</link>
+				<pubDate>Thu, 10 Dec 2026 23:25:10 -0600</pubDate>
+				<guid>https://example.org/notas/third/</guid>
+				<description>&lt;p&gt;Debería dejar los videojuegos para siempre. Lo que tengo &lt;em&gt;definitivamente&lt;/em&gt; es una adicción.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/notas/second/</link>
+				<pubDate>Thu, 10 Dec 2026 23:23:13 -0600</pubDate>
+				<guid>https://example.org/notas/second/</guid>
+				<description>&lt;p&gt;Nunca olvidar:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://example.org/img/carb.png&#34; alt=&#34;I am, am I not? qwq&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/notas/first/</link>
+				<pubDate>Tue, 08 Dec 2026 00:01:25 -0600</pubDate>
+				<guid>https://example.org/notas/first/</guid>
+				<description>&lt;p&gt;I am, am I not? qwq&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://example.org/img/amI.png&#34; alt=&#34;I am, am I not? qwq&#34;&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
